@@ -8,7 +8,7 @@ If I get an idea, I design it, build it, and ship it.
 
 My favorite tools are Figma, VS Code, Git, and GitHub.
 
-My latest project is the [Volt Tech Store](https://github.com/Yangggg-Coding/tech-store), an online store with search, filters, and product pages.
+My latest project is the [Volt Tech Store](https://github.com/Yangggg-Coding/tech-store](https://yangggg-coding.github.io/Tech-Storee/), an online store with search, filters, and product pages.
 
 I'm looking for an internship in web development. You can reach me here:
 
