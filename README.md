@@ -6,7 +6,7 @@ I'm in my third year of a CS degree, and I build web apps.
 
 If I get an idea, I design it, build it, and ship it.
 
-My favorite tools are Figma, VS Code, Git, and GitHub.
+My favorite tools are VS Code, Git, and GitHub.
 
 My latest project is the [Volt Tech Store](https://yangggg-coding.github.io/Tech-Storee/), an online store with search, filters, and product pages.
 
